@@ -1,34 +1,13 @@
 # Reggie Blast
 
-A typing speed game where every keystroke celebrates the absolute legend that is Reggie.
+A typing game for an audience of one: Reggie, the bald king of Rice University.
 
-Built as a fun tribute, this game tests how fast and accurately you can type phrases within a timed session. But unlike boring typing tests, this one rewards you with confetti explosions, falling "Reggie" animations, and escalating visual chaos as your combo streak grows.
+You type phrases. The phrases are things like "reggie's bald head shines brighter than my future" and "BALD IS BEAUTIFUL AND REGGIE IS THE PROOF" and "i would let reggie raise my tuition and say thank you." There are dozens of them and they are all completely unhinged declarations of devotion to a man's scalp.
 
-## Gameplay
+The game tracks your WPM, accuracy, and combo streak in real time. Every correct keystroke feeds the combo counter. Every completed phrase detonates: 25 confetti particles burst at random angles with staggered delays, "Reggie" text rains from the top of the screen, the whole viewport shakes and flashes. The higher your combo, the more violent the celebration. It is deeply unnecessary and exactly right.
 
-- **Timed typing challenges** (default 30 seconds, configurable)
-- **Phrase-by-phrase typing** with per-character correct/error tracking and a moving caret
-- **Combo system** rewarding consecutive correct keystrokes with escalating visual effects
-- **WPM and accuracy tracking** accumulated across phrases
-- **Game history** persisted to localStorage so you can track improvement over time
-- **Caps mode toggle** for extra challenge
+There's a leveling system that runs from REGGIE CURIOUS all the way up to REGGIE HIMSELF at 200,000 cumulative points, passing through titles like CHROME DOME CRUSADER and THE SCALP WHISPERER along the way. There's a store where you spend Reggie Bucks on items like DOME WAX ("Aerodynamic typing achieved") and THE FORBIDDEN COMB ("It disintegrates on contact with the dome"). None of it does anything. All of it matters.
 
-## The Vibes
+History persists to localStorage. There's a WPM histogram on the game-over screen. Archivo Black handles the heavy type, Space Mono handles the input, and the whole thing glows in reds and golds.
 
-This is not a minimal typing test. When you complete a phrase:
-- 25 confetti particles burst with random angles, distances, rotation, and delays
-- "Reggie" text falls from the sky
-- Screen shake and flash effects fire
-- Particle intensity scales with your combo streak
-
-The visual personality is over-the-top on purpose. Archivo Black + Space Grotesk + Space Mono fonts in a red/orange/gold color scheme.
-
-## Screens
-
-- **Start screen** with game setup
-- **Playing state** with live WPM, accuracy, combo, and timer
-- **Game over** with full stats breakdown
-
-## Tech
-
-Next.js, TypeScript, React, CSS animations, localStorage for persistence
+Built with Next.js and TypeScript. Made with reverence.
